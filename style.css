@@ -1,0 +1,12 @@
+.myClass {
+     padding: 10px;
+     border: 1px solid #ccc;
+}
+.targetElement {
+     padding: 10px;
+     background-color: lightgray;
+}
+.active {
+     background-color: yellow;
+     font-weight: bold;
+ }
